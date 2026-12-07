@@ -1,0 +1,4607 @@
+{
+  "metadata": {
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "crawled_at_utc": "2026-12-07T20:16:23.224658Z",
+    "total_countries": 195,
+    "failed_countries": [],
+    "missing_field_counts": {
+      "capital": 0,
+      "population": 0,
+      "density": 0,
+      "area": 0,
+      "neighbors": 37,
+      "languages": 0,
+      "timezones": 0,
+      "political_system": 0
+    }
+  },
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "capital": [
+        "Kabul"
+      ],
+      "population": 50000000,
+      "density": 64.0,
+      "area": 652864.0,
+      "neighbors": [
+        "China",
+        "Iran",
+        "Pakistan",
+        "Tajikistan",
+        "Turkmenistan",
+        "Uzbekistan"
+      ],
+      "languages": [
+        "Pashto",
+        "Dari"
+      ],
+      "timezones": [
+        "UTC+04:30"
+      ],
+      "political_system": "Unitary totalitarian theocratic Islamic emirate",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Afghanistan"
+    },
+    {
+      "name": "Albania",
+      "capital": [
+        "Tirana"
+      ],
+      "population": 2335930,
+      "density": 81.3,
+      "area": 28748.0,
+      "neighbors": [
+        "Greece",
+        "Montenegro",
+        "North Macedonia"
+      ],
+      "languages": [
+        "Albanian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Albania"
+    },
+    {
+      "name": "Algeria",
+      "capital": [
+        "Algiers"
+      ],
+      "population": 47400000,
+      "density": 19.0,
+      "area": 2381741.0,
+      "neighbors": [
+        "Libya",
+        "Mali",
+        "Mauritania",
+        "Morocco",
+        "Niger",
+        "Tunisia"
+      ],
+      "languages": [
+        "Arabic",
+        "Amazigh"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Algeria"
+    },
+    {
+      "name": "Andorra",
+      "capital": [
+        "Andorra la Vella"
+      ],
+      "population": 90021,
+      "density": 192.4,
+      "area": 468.0,
+      "neighbors": [
+        "France",
+        "Spain"
+      ],
+      "languages": [
+        "Catalan"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary co-principality",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andorra"
+    },
+    {
+      "name": "Angola",
+      "capital": [
+        "Luanda"
+      ],
+      "population": 36604681,
+      "density": 29.4,
+      "area": 1246700.0,
+      "neighbors": [
+        "Democratic Republic of the Congo",
+        "Namibia",
+        "Republic of the Congo",
+        "Zambia"
+      ],
+      "languages": [
+        "Portuguese",
+        "Chokwe",
+        "Kimbundu",
+        "Kikongo",
+        "Oshiwambo",
+        "Luchazi",
+        "Umbundu"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Angola"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "capital": [
+        "St. John's"
+      ],
+      "population": 106365,
+      "density": 241.0,
+      "area": 440.0,
+      "neighbors": [],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda"
+    },
+    {
+      "name": "Argentina",
+      "capital": [
+        "Buenos Aires"
+      ],
+      "population": 46735004,
+      "density": 16.8,
+      "area": 2780085.0,
+      "neighbors": [
+        "Bolivia",
+        "Brazil",
+        "Chile",
+        "Paraguay",
+        "Uruguay"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "political_system": "Federal presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Argentina"
+    },
+    {
+      "name": "Armenia",
+      "capital": [
+        "Yerevan"
+      ],
+      "population": 3100100,
+      "density": 104.2,
+      "area": 29743.0,
+      "neighbors": [
+        "Azerbaijan",
+        "Georgia",
+        "Iran",
+        "Turkey"
+      ],
+      "languages": [
+        "Armenian"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Armenia"
+    },
+    {
+      "name": "Australia",
+      "capital": [
+        "Canberra"
+      ],
+      "population": 27801023,
+      "density": 3.7,
+      "area": 7688287.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "political_system": "Federal parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Australia"
+    },
+    {
+      "name": "Austria",
+      "capital": [
+        "Vienna"
+      ],
+      "population": 9219113,
+      "density": 109.9,
+      "area": 83879.0,
+      "neighbors": [
+        "Czech Republic",
+        "Germany",
+        "Hungary",
+        "Italy",
+        "Liechtenstein",
+        "Slovakia",
+        "Slovenia",
+        "Switzerland"
+      ],
+      "languages": [
+        "German"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Federal semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Austria"
+    },
+    {
+      "name": "Azerbaijan",
+      "capital": [
+        "Baku"
+      ],
+      "population": 10353296,
+      "density": 117.0,
+      "area": 86600.0,
+      "neighbors": [
+        "Armenia",
+        "Georgia",
+        "Iran",
+        "Russia",
+        "Turkey"
+      ],
+      "languages": [
+        "Azerbaijani"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under an authoritarian hereditary dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Azerbaijan"
+    },
+    {
+      "name": "Bahamas",
+      "capital": [
+        "Nassau"
+      ],
+      "population": 398165,
+      "density": 39.8,
+      "area": 13880.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bahamas"
+    },
+    {
+      "name": "Bahrain",
+      "capital": [
+        "Manama"
+      ],
+      "population": 1463265,
+      "density": 1864.0,
+      "area": 786.8,
+      "neighbors": [
+        "Saudi Arabia"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary constitutional monarchy under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bahrain"
+    },
+    {
+      "name": "Bangladesh",
+      "capital": [
+        "Dhaka"
+      ],
+      "population": 179300000,
+      "density": 1165.0,
+      "area": 148460.0,
+      "neighbors": [
+        "India",
+        "Myanmar"
+      ],
+      "languages": [
+        "Bengali"
+      ],
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "name": "Barbados",
+      "capital": [
+        "Bridgetown"
+      ],
+      "population": 281998,
+      "density": 660.0,
+      "area": 439.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Barbados"
+    },
+    {
+      "name": "Belarus",
+      "capital": [
+        "Minsk"
+      ],
+      "population": 9109280,
+      "density": 43.9,
+      "area": 207600.0,
+      "neighbors": [
+        "Latvia",
+        "Lithuania",
+        "Poland",
+        "Russia",
+        "Ukraine"
+      ],
+      "languages": [
+        "Belarusian",
+        "Russian"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Belarus"
+    },
+    {
+      "name": "Belgium",
+      "capital": [
+        "City of Brussels"
+      ],
+      "population": 11867634,
+      "density": 385.0,
+      "area": 30689.0,
+      "neighbors": [
+        "France",
+        "Germany",
+        "Luxembourg",
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch",
+        "French",
+        "German"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Federal parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Belgium"
+    },
+    {
+      "name": "Belize",
+      "capital": [
+        "Belmopan"
+      ],
+      "population": 418982,
+      "density": 17.31,
+      "area": 22966.0,
+      "neighbors": [
+        "Guatemala",
+        "Mexico"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Belize"
+    },
+    {
+      "name": "Benin",
+      "capital": [
+        "Porto-Novo"
+      ],
+      "population": 15170420,
+      "density": 94.8,
+      "area": 114763.0,
+      "neighbors": [
+        "Burkina Faso",
+        "Niger",
+        "Nigeria",
+        "Togo"
+      ],
+      "languages": [
+        "French",
+        "Arabic",
+        "English",
+        "Aguna",
+        "Aja",
+        "Alada",
+        "Fon",
+        "Gbe",
+        "Gen",
+        "Gun",
+        "Pherá",
+        "Phla",
+        "Tofin",
+        "Tɔli",
+        "Waci",
+        "Berba",
+        "Kabye",
+        "Lama",
+        "Lukpa",
+        "Mbelime",
+        "Mossi",
+        "Nateni",
+        "Ngangam",
+        "Tammari",
+        "Tem",
+        "Waama",
+        "Yom",
+        "Kwa",
+        "Chakosi",
+        "Foodo",
+        "Ede",
+        "Ifè",
+        "Mokole",
+        "Yoruba",
+        "Yoruboid",
+        "Bariba",
+        "Dendi",
+        "Fula",
+        "Hausa"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Benin"
+    },
+    {
+      "name": "Bhutan",
+      "capital": [
+        "Thimphu"
+      ],
+      "population": 777486,
+      "density": 20.4,
+      "area": 38395.0,
+      "neighbors": [
+        "China",
+        "India"
+      ],
+      "languages": [
+        "Dzongkha"
+      ],
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "political_system": "Unitary parliamentary semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bhutan"
+    },
+    {
+      "name": "Bolivia",
+      "capital": [
+        "Sucre"
+      ],
+      "population": 12749291,
+      "density": 10.4,
+      "area": 1098581.0,
+      "neighbors": [
+        "Argentina",
+        "Brazil",
+        "Chile",
+        "Paraguay",
+        "Peru"
+      ],
+      "languages": [
+        "Spanish",
+        "Quechua",
+        "Aymara",
+        "Guarani",
+        "Other indigenous languages"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bolivia"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "capital": [
+        "Sarajevo"
+      ],
+      "population": 3402000,
+      "density": 61.0,
+      "area": 51209.0,
+      "neighbors": [
+        "Croatia",
+        "Montenegro",
+        "Serbia"
+      ],
+      "languages": [
+        "Bosnian",
+        "Croatian",
+        "Serbian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Federal parliamentary directorial republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina"
+    },
+    {
+      "name": "Botswana",
+      "capital": [
+        "Gaborone"
+      ],
+      "population": 2359609,
+      "density": 4.1,
+      "area": 581730.0,
+      "neighbors": [
+        "Namibia",
+        "South Africa",
+        "Zambia",
+        "Zimbabwe"
+      ],
+      "languages": [
+        "English",
+        "Tswana"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic with an executive presidency",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Botswana"
+    },
+    {
+      "name": "Brazil",
+      "capital": [
+        "Brasília"
+      ],
+      "population": 214211951,
+      "density": 23.8,
+      "area": 8510346.0,
+      "neighbors": [
+        "Argentina",
+        "Bolivia",
+        "Colombia",
+        "France",
+        "Guyana",
+        "Paraguay",
+        "Peru",
+        "Suriname",
+        "Uruguay",
+        "Venezuela"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC-05:00",
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC-02:00"
+      ],
+      "political_system": "Federal presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brazil"
+    },
+    {
+      "name": "Brunei",
+      "capital": [
+        "Bandar Seri Begawan"
+      ],
+      "population": 469775,
+      "density": 72.11,
+      "area": 5765.0,
+      "neighbors": [
+        "Malaysia"
+      ],
+      "languages": [
+        "Malay"
+      ],
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "political_system": "Unitary Islamic absolute monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brunei"
+    },
+    {
+      "name": "Bulgaria",
+      "capital": [
+        "Sofia"
+      ],
+      "population": 6423207,
+      "density": 58.0,
+      "area": 110993.6,
+      "neighbors": [
+        "Greece",
+        "North Macedonia",
+        "Romania",
+        "Serbia",
+        "Turkey"
+      ],
+      "languages": [
+        "Bulgarian"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bulgaria"
+    },
+    {
+      "name": "Burkina Faso",
+      "capital": [
+        "Ouagadougou"
+      ],
+      "population": 22489126,
+      "density": 86.0,
+      "area": 274223.0,
+      "neighbors": [
+        "Benin",
+        "Ghana",
+        "Ivory Coast",
+        "Mali",
+        "Niger",
+        "Togo"
+      ],
+      "languages": [
+        "Mooré",
+        "Dyula",
+        "Fula",
+        "Bissa"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under a military junta",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burkina_Faso"
+    },
+    {
+      "name": "Burundi",
+      "capital": [
+        "Gitega",
+        "Bujumbura"
+      ],
+      "population": 14151540,
+      "density": 565.0,
+      "area": 27834.0,
+      "neighbors": [
+        "Democratic Republic of the Congo",
+        "Rwanda",
+        "Tanzania"
+      ],
+      "languages": [
+        "Kirundi",
+        "French",
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary dominant-party presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burundi"
+    },
+    {
+      "name": "Cambodia",
+      "capital": [
+        "Phnom Penh"
+      ],
+      "population": 17816143,
+      "density": 94.4,
+      "area": 181035.0,
+      "neighbors": [
+        "Laos",
+        "Thailand",
+        "Vietnam"
+      ],
+      "languages": [
+        "Khmer"
+      ],
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional elective monarchy under a hereditary dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cambodia"
+    },
+    {
+      "name": "Cameroon",
+      "capital": [
+        "Yaoundé"
+      ],
+      "population": 30987821,
+      "density": 39.7,
+      "area": 475442.0,
+      "neighbors": [
+        "Central African Republic",
+        "Chad",
+        "Equatorial Guinea",
+        "Gabon",
+        "Nigeria",
+        "Republic of the Congo"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cameroon"
+    },
+    {
+      "name": "Canada",
+      "capital": [
+        "Ottawa"
+      ],
+      "population": 41798407,
+      "density": 4.2,
+      "area": 9984670.0,
+      "neighbors": [
+        "Denmark",
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "political_system": "Federal parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Canada"
+    },
+    {
+      "name": "Cape Verde",
+      "capital": [
+        "Praia"
+      ],
+      "population": 491233,
+      "density": 130.0,
+      "area": 4033.0,
+      "neighbors": [],
+      "languages": [
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC-01:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cape_Verde"
+    },
+    {
+      "name": "Central African Republic",
+      "capital": [
+        "Bangui"
+      ],
+      "population": 5513282,
+      "density": 9.0,
+      "area": 622984.0,
+      "neighbors": [
+        "Cameroon",
+        "Chad",
+        "Democratic Republic of the Congo",
+        "Republic of the Congo",
+        "South Sudan",
+        "Sudan"
+      ],
+      "languages": [
+        "Sango",
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Central_African_Republic"
+    },
+    {
+      "name": "Chad",
+      "capital": [
+        "N'Djamena"
+      ],
+      "population": 20031602,
+      "density": 15.1,
+      "area": 1280000.0,
+      "neighbors": [
+        "Cameroon",
+        "Central African Republic",
+        "Libya",
+        "Niger",
+        "Nigeria",
+        "Sudan"
+      ],
+      "languages": [
+        "French",
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chad"
+    },
+    {
+      "name": "Chile",
+      "capital": [
+        "Santiago"
+      ],
+      "population": 19629588,
+      "density": 24.0,
+      "area": 756101.96,
+      "neighbors": [
+        "Argentina",
+        "Bolivia",
+        "Peru"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00",
+        "UTC-04:00",
+        "UTC-03:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chile"
+    },
+    {
+      "name": "China",
+      "capital": [
+        "Beijing"
+      ],
+      "population": 1404890000,
+      "density": 146.0,
+      "area": 9596961.0,
+      "neighbors": [
+        "Afghanistan",
+        "Bhutan",
+        "India",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Laos",
+        "Mongolia",
+        "Myanmar",
+        "Nepal",
+        "North Korea",
+        "Pakistan",
+        "Russia",
+        "Tajikistan",
+        "Vietnam"
+      ],
+      "languages": [
+        "Standard Chinese"
+      ],
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "political_system": "Unitary communist state",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/China"
+    },
+    {
+      "name": "Colombia",
+      "capital": [
+        "Bogotá"
+      ],
+      "population": 52695952,
+      "density": 46.15,
+      "area": 1141748.0,
+      "neighbors": [
+        "Brazil",
+        "Ecuador",
+        "Panama",
+        "Peru",
+        "Venezuela"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Colombia"
+    },
+    {
+      "name": "Comoros",
+      "capital": [
+        "Moroni"
+      ],
+      "population": 944388,
+      "density": 457.0,
+      "area": 2235.0,
+      "neighbors": [],
+      "languages": [
+        "Comorian",
+        "French",
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Comoros"
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "capital": [
+        "Kinshasa"
+      ],
+      "population": 116452000,
+      "density": 48.0,
+      "area": 2345409.0,
+      "neighbors": [
+        "Angola",
+        "Burundi",
+        "Central African Republic",
+        "Republic of the Congo",
+        "Rwanda",
+        "South Sudan",
+        "Tanzania",
+        "Uganda",
+        "Zambia"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00",
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+    },
+    {
+      "name": "Republic of the Congo",
+      "capital": [
+        "Brazzaville"
+      ],
+      "population": 6228784,
+      "density": 19.0,
+      "area": 342000.0,
+      "neighbors": [
+        "Angola",
+        "Cameroon",
+        "Central African Republic",
+        "Democratic Republic of the Congo",
+        "Gabon"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Republic_of_the_Congo"
+    },
+    {
+      "name": "Costa Rica",
+      "capital": [
+        "San José"
+      ],
+      "population": 5160700,
+      "density": 84.9,
+      "area": 51179.92,
+      "neighbors": [
+        "Nicaragua",
+        "Panama"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Costa_Rica"
+    },
+    {
+      "name": "Croatia",
+      "capital": [
+        "Zagreb"
+      ],
+      "population": 3874993,
+      "density": 68.4,
+      "area": 56561.0,
+      "neighbors": [
+        "Bosnia and Herzegovina",
+        "Hungary",
+        "Montenegro",
+        "Serbia",
+        "Slovenia"
+      ],
+      "languages": [
+        "Croatian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Croatia"
+    },
+    {
+      "name": "Cuba",
+      "capital": [
+        "Havana"
+      ],
+      "population": 9434593,
+      "density": 89.8,
+      "area": 110860.0,
+      "neighbors": [],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Communist state",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cuba"
+    },
+    {
+      "name": "Cyprus",
+      "capital": [
+        "Nicosia"
+      ],
+      "population": 1382000,
+      "density": 123.4,
+      "area": 9251.0,
+      "neighbors": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "Greek",
+        "Turkish"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cyprus"
+    },
+    {
+      "name": "Czech Republic",
+      "capital": [
+        "Prague"
+      ],
+      "population": 10915839,
+      "density": 133.0,
+      "area": 78871.0,
+      "neighbors": [
+        "Austria",
+        "Germany",
+        "Poland",
+        "Slovakia"
+      ],
+      "languages": [
+        "Czech"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Czech_Republic"
+    },
+    {
+      "name": "Denmark",
+      "capital": [
+        "Copenhagen"
+      ],
+      "population": 6049579,
+      "density": 140.93,
+      "area": 42926.0,
+      "neighbors": [
+        "Canada",
+        "Germany"
+      ],
+      "languages": [
+        "Faroese",
+        "Greenlandic"
+      ],
+      "timezones": [
+        "UTC-04:00",
+        "UTC+00:00",
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Danish_Realm"
+    },
+    {
+      "name": "Djibouti",
+      "capital": [
+        "Djibouti City"
+      ],
+      "population": 1066809,
+      "density": 46.0,
+      "area": 23200.0,
+      "neighbors": [
+        "Eritrea",
+        "Ethiopia",
+        "Somalia"
+      ],
+      "languages": [
+        "Arabic",
+        "French",
+        "Somali",
+        "Afar"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary presidential republic under a hereditary dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Djibouti"
+    },
+    {
+      "name": "Dominica",
+      "capital": [
+        "Roseau"
+      ],
+      "population": 65395,
+      "density": 105.0,
+      "area": 750.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dominica"
+    },
+    {
+      "name": "Dominican Republic",
+      "capital": [
+        "Santo Domingo"
+      ],
+      "population": 11532151,
+      "density": 220.0,
+      "area": 48671.0,
+      "neighbors": [
+        "Haiti"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dominican_Republic"
+    },
+    {
+      "name": "Ecuador",
+      "capital": [
+        "Quito"
+      ],
+      "population": 17483326,
+      "density": 69.0,
+      "area": 283561.0,
+      "neighbors": [
+        "Colombia",
+        "Peru"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00",
+        "UTC-05:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ecuador"
+    },
+    {
+      "name": "Egypt",
+      "capital": [
+        "Cairo"
+      ],
+      "population": 120101175,
+      "density": 120.7,
+      "area": 1010408.0,
+      "neighbors": [
+        "Israel",
+        "Libya",
+        "Palestine",
+        "Sudan"
+      ],
+      "languages": [
+        "Arabic",
+        "Egyptian Arabic"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Egypt"
+    },
+    {
+      "name": "El Salvador",
+      "capital": [
+        "San Salvador"
+      ],
+      "population": 6029976,
+      "density": 286.6,
+      "area": 21041.0,
+      "neighbors": [
+        "Guatemala",
+        "Honduras"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/El_Salvador"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "capital": [
+        "Ciudad de la Paz"
+      ],
+      "population": 1795834,
+      "density": 67.0,
+      "area": 28050.0,
+      "neighbors": [
+        "Cameroon",
+        "Gabon"
+      ],
+      "languages": [
+        "Spanish",
+        "French",
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic under a hereditary dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Equatorial_Guinea"
+    },
+    {
+      "name": "Eritrea",
+      "capital": [
+        "Asmara"
+      ],
+      "population": 6400000,
+      "density": 29.0,
+      "area": 120000.0,
+      "neighbors": [
+        "Djibouti",
+        "Ethiopia",
+        "Sudan"
+      ],
+      "languages": [
+        "Tigrinya",
+        "Tigre",
+        "Kunama",
+        "Saho",
+        "Afar",
+        "Bilen",
+        "Nara",
+        "Beja",
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary one-party presidential republic under a totalitarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eritrea"
+    },
+    {
+      "name": "Estonia",
+      "capital": [
+        "Tallinn"
+      ],
+      "population": 1362954,
+      "density": 30.3,
+      "area": 45335.0,
+      "neighbors": [
+        "Latvia",
+        "Russia"
+      ],
+      "languages": [
+        "Estonian"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Estonia"
+    },
+    {
+      "name": "Eswatini",
+      "capital": [
+        "Mbabane",
+        "Lobamba"
+      ],
+      "population": 1236126,
+      "density": 66.8,
+      "area": 17364.0,
+      "neighbors": [
+        "Mozambique",
+        "South Africa"
+      ],
+      "languages": [
+        "Swazi",
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary diarchic elective absolute monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eswatini"
+    },
+    {
+      "name": "Ethiopia",
+      "capital": [
+        "Addis Ababa"
+      ],
+      "population": 138902185,
+      "density": 92.7,
+      "area": 1104300.0,
+      "neighbors": [
+        "Djibouti",
+        "Eritrea",
+        "Kenya",
+        "Somalia",
+        "South Sudan",
+        "Sudan"
+      ],
+      "languages": [
+        "Amharic",
+        "Oromo",
+        "Somali",
+        "Tigrinya",
+        "Afar"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Federal parliamentary republic under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ethiopia"
+    },
+    {
+      "name": "Fiji",
+      "capital": [
+        "Suva"
+      ],
+      "population": 936000,
+      "density": 46.4,
+      "area": 18274.0,
+      "neighbors": [],
+      "languages": [
+        "English",
+        "Fijian",
+        "Hindi"
+      ],
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fiji"
+    },
+    {
+      "name": "Finland",
+      "capital": [
+        "Helsinki"
+      ],
+      "population": 5652881,
+      "density": 18.4,
+      "area": 338455.0,
+      "neighbors": [
+        "Norway",
+        "Russia",
+        "Sweden"
+      ],
+      "languages": [
+        "Finnish",
+        "Swedish"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Finland"
+    },
+    {
+      "name": "France",
+      "capital": [
+        "Paris"
+      ],
+      "population": 69081996,
+      "density": 109.0,
+      "area": 632702.3,
+      "neighbors": [
+        "Andorra",
+        "Belgium",
+        "Brazil",
+        "Germany",
+        "Italy",
+        "Luxembourg",
+        "Monaco",
+        "Netherlands",
+        "Spain",
+        "Suriname",
+        "Switzerland"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/France"
+    },
+    {
+      "name": "Gabon",
+      "capital": [
+        "Libreville"
+      ],
+      "population": 2647400,
+      "density": 10.0,
+      "area": 267668.0,
+      "neighbors": [
+        "Cameroon",
+        "Equatorial Guinea",
+        "Republic of the Congo"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gabon"
+    },
+    {
+      "name": "Gambia",
+      "capital": [
+        "Banjul"
+      ],
+      "population": 2422712,
+      "density": 227.0,
+      "area": 11300.0,
+      "neighbors": [
+        "Senegal"
+      ],
+      "languages": [
+        "English",
+        "Mandinka",
+        "Pulaar",
+        "Wolof",
+        "Serer",
+        "Jola",
+        "Balanta",
+        "Arabic",
+        "Jola-Fonyi",
+        "Mandjak",
+        "Mankanya",
+        "Noon",
+        "Dyula",
+        "Soninke",
+        "Fula",
+        "Karon",
+        "Kassonke",
+        "Cangin",
+        "Gambian Sign Language"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gambia"
+    },
+    {
+      "name": "Georgia",
+      "capital": [
+        "Tbilisi"
+      ],
+      "population": 3657000,
+      "density": 56.3,
+      "area": 69700.0,
+      "neighbors": [
+        "Armenia",
+        "Azerbaijan",
+        "Russia",
+        "Turkey"
+      ],
+      "languages": [
+        "Georgian"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Georgia_(country)"
+    },
+    {
+      "name": "Germany",
+      "capital": [
+        "Berlin"
+      ],
+      "population": 83467117,
+      "density": 233.0,
+      "area": 357022.0,
+      "neighbors": [
+        "Austria",
+        "Belgium",
+        "Czech Republic",
+        "Denmark",
+        "France",
+        "Luxembourg",
+        "Netherlands",
+        "Poland",
+        "Switzerland"
+      ],
+      "languages": [
+        "German"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Federal parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Germany"
+    },
+    {
+      "name": "Ghana",
+      "capital": [
+        "Accra"
+      ],
+      "population": 35039451,
+      "density": 151.0,
+      "area": 240000.0,
+      "neighbors": [
+        "Burkina Faso",
+        "Ivory Coast",
+        "Togo"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ghana"
+    },
+    {
+      "name": "Greece",
+      "capital": [
+        "Athens"
+      ],
+      "population": 10372335,
+      "density": 78.9,
+      "area": 131957.0,
+      "neighbors": [
+        "Albania",
+        "Bulgaria",
+        "North Macedonia",
+        "Turkey"
+      ],
+      "languages": [
+        "Greek"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Greece"
+    },
+    {
+      "name": "Grenada",
+      "capital": [
+        "St. George's"
+      ],
+      "population": 114621,
+      "density": 333.0,
+      "area": 344.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Grenada"
+    },
+    {
+      "name": "Guatemala",
+      "capital": [
+        "Guatemala City"
+      ],
+      "population": 18636532,
+      "density": 166.0,
+      "area": 108889.0,
+      "neighbors": [
+        "Belize",
+        "El Salvador",
+        "Honduras",
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guatemala"
+    },
+    {
+      "name": "Guinea",
+      "capital": [
+        "Conakry"
+      ],
+      "population": 17521167,
+      "density": 71.3,
+      "area": 245857.0,
+      "neighbors": [
+        "Guinea-Bissau",
+        "Ivory Coast",
+        "Liberia",
+        "Mali",
+        "Senegal",
+        "Sierra Leone"
+      ],
+      "languages": [
+        "Susu",
+        "Fulani",
+        "Malinke",
+        "Kissi",
+        "Kpelle",
+        "Toma",
+        "Landuma",
+        "Uanian",
+        "French"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guinea"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "capital": [
+        "Bissau"
+      ],
+      "population": 2080000,
+      "density": 47.0,
+      "area": 36125.0,
+      "neighbors": [
+        "Guinea",
+        "Senegal"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under a military junta",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guinea-Bissau"
+    },
+    {
+      "name": "Guyana",
+      "capital": [
+        "Georgetown"
+      ],
+      "population": 878674,
+      "density": 5.21,
+      "area": 214969.0,
+      "neighbors": [
+        "Brazil",
+        "Suriname",
+        "Venezuela"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Parliamentary republic with an executive president",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guyana"
+    },
+    {
+      "name": "Haiti",
+      "capital": [
+        "Port-au-Prince"
+      ],
+      "population": 11906096,
+      "density": 417.0,
+      "area": 27700.0,
+      "neighbors": [
+        "Dominican Republic"
+      ],
+      "languages": [
+        "French",
+        "Haitian Creole"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Semi-presidential republic ( de jure )",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Haiti"
+    },
+    {
+      "name": "Honduras",
+      "capital": [
+        "Tegucigalpa"
+      ],
+      "population": 10186738,
+      "density": 85.0,
+      "area": 112492.0,
+      "neighbors": [
+        "El Salvador",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Honduras"
+    },
+    {
+      "name": "Hungary",
+      "capital": [
+        "Budapest"
+      ],
+      "population": 9489000,
+      "density": 102.0,
+      "area": 93030.0,
+      "neighbors": [
+        "Austria",
+        "Croatia",
+        "Romania",
+        "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Ukraine"
+      ],
+      "languages": [
+        "Hungarian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hungary"
+    },
+    {
+      "name": "Iceland",
+      "capital": [
+        "Reykjavík"
+      ],
+      "population": 394324,
+      "density": 3.82,
+      "area": 103125.0,
+      "neighbors": [],
+      "languages": [
+        "Icelandic"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Iceland"
+    },
+    {
+      "name": "India",
+      "capital": [
+        "New Delhi"
+      ],
+      "population": 1480000000,
+      "density": 436.9,
+      "area": 3287263.0,
+      "neighbors": [
+        "Bangladesh",
+        "Bhutan",
+        "China",
+        "Myanmar",
+        "Nepal",
+        "Pakistan"
+      ],
+      "languages": [
+        "Hindi",
+        "English"
+      ],
+      "timezones": [
+        "UTC+05:30"
+      ],
+      "political_system": "Federal parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/India"
+    },
+    {
+      "name": "Indonesia",
+      "capital": [
+        "Jakarta"
+      ],
+      "population": 290125073,
+      "density": 150.0,
+      "area": 1904569.0,
+      "neighbors": [
+        "Malaysia",
+        "Papua New Guinea",
+        "Timor-Leste"
+      ],
+      "languages": [
+        "Indonesian"
+      ],
+      "timezones": [
+        "UTC+07:00",
+        "UTC+08:00",
+        "UTC+09:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Indonesia"
+    },
+    {
+      "name": "Iran",
+      "capital": [
+        "Tehran"
+      ],
+      "population": 92417681,
+      "density": 52.0,
+      "area": 1648195.0,
+      "neighbors": [
+        "Afghanistan",
+        "Armenia",
+        "Azerbaijan",
+        "Iraq",
+        "Pakistan",
+        "Turkey",
+        "Turkmenistan"
+      ],
+      "languages": [
+        "Persian"
+      ],
+      "timezones": [
+        "UTC+03:30"
+      ],
+      "political_system": "Unitary presidential theocratic Islamic republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Iran"
+    },
+    {
+      "name": "Iraq",
+      "capital": [
+        "Baghdad",
+        "Country"
+      ],
+      "population": 46118793,
+      "density": 82.7,
+      "area": 438317.0,
+      "neighbors": [
+        "Iran",
+        "Jordan",
+        "Kuwait",
+        "Saudi Arabia",
+        "Syria",
+        "Turkey"
+      ],
+      "languages": [
+        "Arabic",
+        "Kurdish"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Federal parliamentary republic under confessionalism",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Iraq"
+    },
+    {
+      "name": "Ireland",
+      "capital": [
+        "Dublin"
+      ],
+      "population": 5525600,
+      "density": 76.6,
+      "area": 70273.0,
+      "neighbors": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "Irish",
+        "English"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+    },
+    {
+      "name": "Israel",
+      "capital": [
+        "Jerusalem"
+      ],
+      "population": 10147200,
+      "density": 466.0,
+      "area": 20770.0,
+      "neighbors": [
+        "Egypt",
+        "Jordan",
+        "Lebanon",
+        "Palestine",
+        "Syria"
+      ],
+      "languages": [
+        "Hebrew"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Israel"
+    },
+    {
+      "name": "Italy",
+      "capital": [
+        "Rome"
+      ],
+      "population": 58934336,
+      "density": 195.5,
+      "area": 301340.0,
+      "neighbors": [
+        "Austria",
+        "France",
+        "San Marino",
+        "Slovenia",
+        "Switzerland",
+        "Vatican City"
+      ],
+      "languages": [
+        "Italian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Italy"
+    },
+    {
+      "name": "Ivory Coast",
+      "capital": [
+        "Yamoussoukro"
+      ],
+      "population": 33293101,
+      "density": 97.7,
+      "area": 322462.0,
+      "neighbors": [
+        "Burkina Faso",
+        "Ghana",
+        "Guinea",
+        "Liberia",
+        "Mali"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ivory_Coast"
+    },
+    {
+      "name": "Jamaica",
+      "capital": [
+        "Kingston"
+      ],
+      "population": 2824913,
+      "density": 266.0,
+      "area": 10991.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jamaica"
+    },
+    {
+      "name": "Japan",
+      "capital": [
+        "Tokyo"
+      ],
+      "population": 122950000,
+      "density": 330.0,
+      "area": 377975.0,
+      "neighbors": [],
+      "languages": [
+        "Japanese"
+      ],
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Japan"
+    },
+    {
+      "name": "Jordan",
+      "capital": [
+        "Amman"
+      ],
+      "population": 11484805,
+      "density": 114.0,
+      "area": 89342.0,
+      "neighbors": [
+        "Iraq",
+        "Israel",
+        "Palestine",
+        "Saudi Arabia",
+        "Syria"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary parliamentary semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jordan"
+    },
+    {
+      "name": "Kazakhstan",
+      "capital": [
+        "Astana"
+      ],
+      "population": 20604819,
+      "density": 7.63,
+      "area": 2724910.0,
+      "neighbors": [
+        "China",
+        "Kyrgyzstan",
+        "Russia",
+        "Turkmenistan",
+        "Uzbekistan"
+      ],
+      "languages": [
+        "Kazakh",
+        "Russian"
+      ],
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "political_system": "Unitary presidential republic under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kazakhstan"
+    },
+    {
+      "name": "Kenya",
+      "capital": [
+        "Nairobi"
+      ],
+      "population": 54227015,
+      "density": 82.0,
+      "area": 580367.0,
+      "neighbors": [
+        "Ethiopia",
+        "Somalia",
+        "South Sudan",
+        "Tanzania",
+        "Uganda"
+      ],
+      "languages": [
+        "Swahili",
+        "English"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kenya"
+    },
+    {
+      "name": "Kiribati",
+      "capital": [
+        "Tarawa"
+      ],
+      "population": 138000,
+      "density": 170.37,
+      "area": 811.19,
+      "neighbors": [],
+      "languages": [
+        "Gilbertese",
+        "English"
+      ],
+      "timezones": [
+        "UTC+12:00",
+        "UTC+13:00",
+        "UTC+14:00"
+      ],
+      "political_system": "Unitary parliamentary republic with an executive president",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kiribati"
+    },
+    {
+      "name": "Kuwait",
+      "capital": [
+        "Kuwait City"
+      ],
+      "population": 5118445,
+      "density": 200.2,
+      "area": 17818.0,
+      "neighbors": [
+        "Iraq",
+        "Saudi Arabia"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kuwait"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "capital": [
+        "Bishkek"
+      ],
+      "population": 7500000,
+      "density": 37.0,
+      "area": 200105.0,
+      "neighbors": [
+        "China",
+        "Kazakhstan",
+        "Tajikistan",
+        "Uzbekistan"
+      ],
+      "languages": [
+        "Kyrgyz Russian"
+      ],
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kyrgyzstan"
+    },
+    {
+      "name": "Laos",
+      "capital": [
+        "Vientiane"
+      ],
+      "population": 7241800,
+      "density": 28.48,
+      "area": 236800.0,
+      "neighbors": [
+        "Cambodia",
+        "China",
+        "Myanmar",
+        "Thailand",
+        "Vietnam"
+      ],
+      "languages": [
+        "Lao"
+      ],
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "political_system": "Communist state",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laos"
+    },
+    {
+      "name": "Latvia",
+      "capital": [
+        "Riga"
+      ],
+      "population": 1842226,
+      "density": 29.6,
+      "area": 64589.0,
+      "neighbors": [
+        "Belarus",
+        "Estonia",
+        "Lithuania",
+        "Russia"
+      ],
+      "languages": [
+        "Latvian a"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Latvia"
+    },
+    {
+      "name": "Lebanon",
+      "capital": [
+        "Beirut"
+      ],
+      "population": 5364482,
+      "density": 513.0,
+      "area": 10452.0,
+      "neighbors": [
+        "Israel",
+        "Syria"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic under confessionalism",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lebanon"
+    },
+    {
+      "name": "Lesotho",
+      "capital": [
+        "Maseru"
+      ],
+      "population": 2116427,
+      "density": 68.1,
+      "area": 30355.0,
+      "neighbors": [
+        "South Africa"
+      ],
+      "languages": [
+        "Sesotho",
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lesotho"
+    },
+    {
+      "name": "Liberia",
+      "capital": [
+        "Monrovia"
+      ],
+      "population": 5437249,
+      "density": 57.9,
+      "area": 111370.0,
+      "neighbors": [
+        "Guinea",
+        "Ivory Coast",
+        "Sierra Leone"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Liberia"
+    },
+    {
+      "name": "Libya",
+      "capital": [
+        "Tripoli"
+      ],
+      "population": 7361263,
+      "density": 4.2,
+      "area": 1759541.0,
+      "neighbors": [
+        "Algeria",
+        "Chad",
+        "Egypt",
+        "Niger",
+        "Sudan",
+        "Tunisia"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary republic under a provisional government ( GNU )",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Libya"
+    },
+    {
+      "name": "Liechtenstein",
+      "capital": [
+        "Vaduz"
+      ],
+      "population": 41237,
+      "density": 249.0,
+      "area": 160.5,
+      "neighbors": [
+        "Austria",
+        "Switzerland"
+      ],
+      "languages": [
+        "German"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Liechtenstein"
+    },
+    {
+      "name": "Lithuania",
+      "capital": [
+        "Vilnius"
+      ],
+      "population": 2897430,
+      "density": 46.0,
+      "area": 65300.0,
+      "neighbors": [
+        "Belarus",
+        "Latvia",
+        "Poland",
+        "Russia"
+      ],
+      "languages": [
+        "Lithuanian"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lithuania"
+    },
+    {
+      "name": "Luxembourg",
+      "capital": [
+        "Luxembourg"
+      ],
+      "population": 696268,
+      "density": 268.3,
+      "area": 2586.4,
+      "neighbors": [
+        "Belgium",
+        "France",
+        "Germany"
+      ],
+      "languages": [
+        "Luxembourgish",
+        "German",
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Luxembourg"
+    },
+    {
+      "name": "Madagascar",
+      "capital": [
+        "Antananarivo"
+      ],
+      "population": 31964956,
+      "density": 55.0,
+      "area": 592796.0,
+      "neighbors": [],
+      "languages": [
+        "Malagasy",
+        "French"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under a military junta",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Madagascar"
+    },
+    {
+      "name": "Malawi",
+      "capital": [
+        "Lilongwe"
+      ],
+      "population": 23012886,
+      "density": 242.1,
+      "area": 118484.0,
+      "neighbors": [
+        "Mozambique",
+        "Tanzania",
+        "Zambia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Malawi"
+    },
+    {
+      "name": "Malaysia",
+      "capital": [
+        "Kuala Lumpur"
+      ],
+      "population": 34374300,
+      "density": 101.0,
+      "area": 330803.0,
+      "neighbors": [
+        "Brunei",
+        "Indonesia",
+        "Thailand"
+      ],
+      "languages": [
+        "Malay"
+      ],
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "political_system": "Federal parliamentary constitutional elective monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Malaysia"
+    },
+    {
+      "name": "Maldives",
+      "capital": [
+        "Malé"
+      ],
+      "population": 601269,
+      "density": 1728.63,
+      "area": 298.0,
+      "neighbors": [],
+      "languages": [
+        "Dhivehi"
+      ],
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Maldives"
+    },
+    {
+      "name": "Mali",
+      "capital": [
+        "Bamako"
+      ],
+      "population": 25200000,
+      "density": 18.0,
+      "area": 1240192.0,
+      "neighbors": [
+        "Algeria",
+        "Burkina Faso",
+        "Guinea",
+        "Ivory Coast",
+        "Mauritania",
+        "Niger",
+        "Senegal"
+      ],
+      "languages": [
+        "Bambara",
+        "Bobo",
+        "Hassaniya Arabic",
+        "Bozo",
+        "Dogon",
+        "Toro So",
+        "Fula",
+        "Kassonke",
+        "Maninke",
+        "Minyanka",
+        "Senufo",
+        "Senara",
+        "Songhay",
+        "Koyraboro Senni",
+        "Soninke",
+        "Tamasheq"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic under a military junta",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mali"
+    },
+    {
+      "name": "Malta",
+      "capital": [
+        "Valletta"
+      ],
+      "population": 588254,
+      "density": 1649.0,
+      "area": 316.0,
+      "neighbors": [],
+      "languages": [
+        "Maltese",
+        "English",
+        "Maltese Sign Language"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Malta"
+    },
+    {
+      "name": "Marshall Islands",
+      "capital": [
+        "Majuro"
+      ],
+      "population": 37548,
+      "density": 233.0,
+      "area": 181.43,
+      "neighbors": [],
+      "languages": [
+        "Marshallese",
+        "English"
+      ],
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "political_system": "Unitary parliamentary republic with an executive president",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+    },
+    {
+      "name": "Mauritania",
+      "capital": [
+        "Nouakchott"
+      ],
+      "population": 5461319,
+      "density": 3.4,
+      "area": 1030000.0,
+      "neighbors": [
+        "Algeria",
+        "Mali",
+        "Senegal"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary semi-presidential Islamic republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mauritania"
+    },
+    {
+      "name": "Mauritius",
+      "capital": [
+        "Port Louis"
+      ],
+      "population": 1235260,
+      "density": 605.5,
+      "area": 2040.0,
+      "neighbors": [],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+      "name": "Mexico",
+      "capital": [
+        "Mexico City"
+      ],
+      "population": 130911314,
+      "density": 61.0,
+      "area": 1972550.0,
+      "neighbors": [
+        "Belize",
+        "Guatemala",
+        "United States"
+      ],
+      "languages": [
+        "Spanish",
+        "68 Indigenous languages"
+      ],
+      "timezones": [
+        "UTC-08:00",
+        "UTC-07:00",
+        "UTC-06:00",
+        "UTC-05:00"
+      ],
+      "political_system": "Federal presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mexico"
+    },
+    {
+      "name": "Federated States of Micronesia",
+      "capital": [
+        "Palikir"
+      ],
+      "population": 75817,
+      "density": 108.0,
+      "area": 702.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+10:00"
+      ],
+      "political_system": "Federal assembly-independent republic under a non-partisan democracy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia"
+    },
+    {
+      "name": "Moldova",
+      "capital": [
+        "Chișinău"
+      ],
+      "population": 2365645,
+      "density": 78.0,
+      "area": 33843.0,
+      "neighbors": [
+        "Romania",
+        "Ukraine"
+      ],
+      "languages": [
+        "Romanian"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Moldova"
+    },
+    {
+      "name": "Monaco",
+      "capital": [
+        "Monaco"
+      ],
+      "population": 38857,
+      "density": 18446.0,
+      "area": 2.08,
+      "neighbors": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Monaco"
+    },
+    {
+      "name": "Mongolia",
+      "capital": [
+        "Ulaanbaatar"
+      ],
+      "population": 3591120,
+      "density": 2.24,
+      "area": 1564116.0,
+      "neighbors": [
+        "China",
+        "Russia"
+      ],
+      "languages": [
+        "Mongolian"
+      ],
+      "timezones": [
+        "UTC+07:00",
+        "UTC+08:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mongolia"
+    },
+    {
+      "name": "Montenegro",
+      "capital": [
+        "Podgorica"
+      ],
+      "population": 622902,
+      "density": 43.6,
+      "area": 13883.0,
+      "neighbors": [
+        "Albania",
+        "Bosnia and Herzegovina",
+        "Croatia",
+        "Serbia"
+      ],
+      "languages": [
+        "Montenegrin"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Montenegro"
+    },
+    {
+      "name": "Morocco",
+      "capital": [
+        "Rabat"
+      ],
+      "population": 37254695,
+      "density": 79.0,
+      "area": 446550.0,
+      "neighbors": [
+        "Algeria",
+        "Spain"
+      ],
+      "languages": [
+        "Arabic",
+        "Tamazight"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary parliamentary semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Morocco"
+    },
+    {
+      "name": "Mozambique",
+      "capital": [
+        "Maputo"
+      ],
+      "population": 34881007,
+      "density": 43.5,
+      "area": 801590.0,
+      "neighbors": [
+        "Eswatini",
+        "Malawi",
+        "South Africa",
+        "Tanzania",
+        "Zambia",
+        "Zimbabwe"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary dominant-party semi-presidential republic under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mozambique"
+    },
+    {
+      "name": "Myanmar",
+      "capital": [
+        "Naypyidaw"
+      ],
+      "population": 51316756,
+      "density": 83.8,
+      "area": 676579.0,
+      "neighbors": [
+        "Bangladesh",
+        "China",
+        "India",
+        "Laos",
+        "Thailand"
+      ],
+      "languages": [
+        "Burmese"
+      ],
+      "timezones": [
+        "UTC+06:30"
+      ],
+      "political_system": "Unitary assembly-independent republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Myanmar"
+    },
+    {
+      "name": "Namibia",
+      "capital": [
+        "Windhoek"
+      ],
+      "population": 3022401,
+      "density": 3.7,
+      "area": 825615.0,
+      "neighbors": [
+        "Angola",
+        "Botswana",
+        "South Africa",
+        "Zambia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Namibia"
+    },
+    {
+      "name": "Nauru",
+      "capital": [
+        "Yaren"
+      ],
+      "population": 12025,
+      "density": 480.0,
+      "area": 21.0,
+      "neighbors": [],
+      "languages": [
+        "Nauruan",
+        "English"
+      ],
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "political_system": "Unitary parliamentary republic with an executive presidency under a non-partisan democracy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nauru"
+    },
+    {
+      "name": "Nepal",
+      "capital": [
+        "Kathmandu"
+      ],
+      "population": 31122387,
+      "density": 180.0,
+      "area": 147181.0,
+      "neighbors": [
+        "China",
+        "India"
+      ],
+      "languages": [
+        "Nepali"
+      ],
+      "timezones": [
+        "UTC+05:45"
+      ],
+      "political_system": "Federal parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nepal"
+    },
+    {
+      "name": "Netherlands",
+      "capital": [
+        "Amsterdam"
+      ],
+      "population": 18130208,
+      "density": 541.0,
+      "area": 41865.0,
+      "neighbors": [
+        "Belgium",
+        "France",
+        "Germany"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "timezones": [
+        "UTC-04:00",
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Netherlands"
+    },
+    {
+      "name": "New Zealand",
+      "capital": [
+        "Wellington"
+      ],
+      "population": 5362270,
+      "density": 20.0,
+      "area": 263310.0,
+      "neighbors": [],
+      "languages": [
+        "English",
+        "Māori",
+        "NZ Sign Language"
+      ],
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/New_Zealand"
+    },
+    {
+      "name": "Nicaragua",
+      "capital": [
+        "Managua"
+      ],
+      "population": 7097329,
+      "density": 59.0,
+      "area": 130375.0,
+      "neighbors": [
+        "Costa Rica",
+        "Honduras"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "political_system": "Unitary diarchic presidential socialist republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nicaragua"
+    },
+    {
+      "name": "Niger",
+      "capital": [
+        "Niamey"
+      ],
+      "population": 28814878,
+      "density": 23.0,
+      "area": 1267000.0,
+      "neighbors": [
+        "Algeria",
+        "Benin",
+        "Burkina Faso",
+        "Chad",
+        "Libya",
+        "Mali",
+        "Nigeria"
+      ],
+      "languages": [
+        "Hausa"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under a military junta",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Niger"
+    },
+    {
+      "name": "Nigeria",
+      "capital": [
+        "Abuja"
+      ],
+      "population": 242747130,
+      "density": 249.8,
+      "area": 923769.0,
+      "neighbors": [
+        "Benin",
+        "Cameroon",
+        "Chad",
+        "Niger"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Federal presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nigeria"
+    },
+    {
+      "name": "North Korea",
+      "capital": [
+        "Pyongyang"
+      ],
+      "population": 25950000,
+      "density": 220.0,
+      "area": 120538.0,
+      "neighbors": [
+        "China",
+        "Russia",
+        "South Korea"
+      ],
+      "languages": [
+        "Korean"
+      ],
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "political_system": "Unitary communist state",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/North_Korea"
+    },
+    {
+      "name": "North Macedonia",
+      "capital": [
+        "Skopje"
+      ],
+      "population": 1836713,
+      "density": 71.43,
+      "area": 25436.0,
+      "neighbors": [
+        "Albania",
+        "Bulgaria",
+        "Greece",
+        "Serbia"
+      ],
+      "languages": [
+        "Macedonian",
+        "Albanian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/North_Macedonia"
+    },
+    {
+      "name": "Norway",
+      "capital": [
+        "Oslo"
+      ],
+      "population": 5633770,
+      "density": 14.6,
+      "area": 385207.0,
+      "neighbors": [
+        "Finland",
+        "Russia",
+        "Sweden"
+      ],
+      "languages": [
+        "Norwegian",
+        "Sámi"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Norway"
+    },
+    {
+      "name": "Oman",
+      "capital": [
+        "Muscat"
+      ],
+      "population": 5398645,
+      "density": 17.0,
+      "area": 315331.0,
+      "neighbors": [
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Yemen"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Unitary Islamic absolute monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Oman"
+    },
+    {
+      "name": "Pakistan",
+      "capital": [
+        "Islamabad"
+      ],
+      "population": 241499431,
+      "density": 273.8,
+      "area": 881913.0,
+      "neighbors": [
+        "Afghanistan",
+        "China",
+        "India",
+        "Iran"
+      ],
+      "languages": [
+        "Urdu",
+        "English"
+      ],
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "political_system": "Federal parliamentary Islamic republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pakistan"
+    },
+    {
+      "name": "Palau",
+      "capital": [
+        "Ngerulmud"
+      ],
+      "population": 17614,
+      "density": 38.0,
+      "area": 459.0,
+      "neighbors": [],
+      "languages": [
+        "Palauan",
+        "English"
+      ],
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "political_system": "Unitary presidential republic under a non-partisan democracy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Palau"
+    },
+    {
+      "name": "Palestine",
+      "capital": [
+        "Jerusalem",
+        "Ramallah"
+      ],
+      "population": 5483450,
+      "density": 731.0,
+      "area": 6020.0,
+      "neighbors": [
+        "Egypt",
+        "Israel",
+        "Jordan"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under a provisional government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Palestine"
+    },
+    {
+      "name": "Panama",
+      "capital": [
+        "Panama City"
+      ],
+      "population": 4571189,
+      "density": 56.0,
+      "area": 75417.0,
+      "neighbors": [
+        "Colombia",
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Panama"
+    },
+    {
+      "name": "Papua New Guinea",
+      "capital": [
+        "Port Moresby"
+      ],
+      "population": 11781559,
+      "density": 25.5,
+      "area": 462840.0,
+      "neighbors": [
+        "Indonesia"
+      ],
+      "languages": [
+        "English",
+        "Hiri Motu",
+        "PNG Sign Language",
+        "Tok Pisin"
+      ],
+      "timezones": [
+        "UTC+10:00",
+        "UTC+11:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Papua_New_Guinea"
+    },
+    {
+      "name": "Paraguay",
+      "capital": [
+        "Asunción"
+      ],
+      "population": 6460159,
+      "density": 15.1,
+      "area": 406752.0,
+      "neighbors": [
+        "Argentina",
+        "Bolivia",
+        "Brazil"
+      ],
+      "languages": [
+        "Spanish",
+        "Guarani"
+      ],
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paraguay"
+    },
+    {
+      "name": "Peru",
+      "capital": [
+        "Lima"
+      ],
+      "population": 34352720,
+      "density": 23.0,
+      "area": 1285216.0,
+      "neighbors": [
+        "Bolivia",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Ecuador"
+      ],
+      "languages": [
+        "Spanish",
+        "Quechua",
+        "Aymara",
+        "Other Indigenous languages"
+      ],
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peru"
+    },
+    {
+      "name": "Philippines",
+      "capital": [
+        "Manila"
+      ],
+      "population": 114849400,
+      "density": 363.45,
+      "area": 300000.0,
+      "neighbors": [],
+      "languages": [
+        "Filipino",
+        "English"
+      ],
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "name": "Poland",
+      "capital": [
+        "Warsaw"
+      ],
+      "population": 37212000,
+      "density": 126.0,
+      "area": 312696.0,
+      "neighbors": [
+        "Belarus",
+        "Czech Republic",
+        "Germany",
+        "Lithuania",
+        "Russia",
+        "Slovakia",
+        "Ukraine"
+      ],
+      "languages": [
+        "Polish"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Poland"
+    },
+    {
+      "name": "Portugal",
+      "capital": [
+        "Lisbon"
+      ],
+      "population": 11424031,
+      "density": 123.9,
+      "area": 92225.0,
+      "neighbors": [
+        "Spain"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Portugal"
+    },
+    {
+      "name": "Qatar",
+      "capital": [
+        "Doha"
+      ],
+      "population": 3214609,
+      "density": 264.0,
+      "area": 11581.0,
+      "neighbors": [
+        "Saudi Arabia"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Constitutional monarchy under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Qatar"
+    },
+    {
+      "name": "Romania",
+      "capital": [
+        "Bucharest"
+      ],
+      "population": 19041322,
+      "density": 79.9,
+      "area": 238397.0,
+      "neighbors": [
+        "Bulgaria",
+        "Hungary",
+        "Moldova",
+        "Serbia",
+        "Ukraine"
+      ],
+      "languages": [
+        "Romanian"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Romania"
+    },
+    {
+      "name": "Russia",
+      "capital": [
+        "Moscow"
+      ],
+      "population": 146028325,
+      "density": 8.4,
+      "area": 17098246.0,
+      "neighbors": [
+        "Azerbaijan",
+        "Belarus",
+        "China",
+        "Estonia",
+        "Finland",
+        "Georgia",
+        "Kazakhstan",
+        "Latvia",
+        "Lithuania",
+        "Mongolia",
+        "North Korea",
+        "Norway",
+        "Poland",
+        "Ukraine"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "timezones": [
+        "UTC+02:00",
+        "UTC+03:00",
+        "UTC+04:00",
+        "UTC+05:00",
+        "UTC+06:00",
+        "UTC+07:00",
+        "UTC+08:00",
+        "UTC+09:00",
+        "UTC+10:00",
+        "UTC+11:00",
+        "UTC+12:00"
+      ],
+      "political_system": "Federal semi-presidential republic under an authoritarian government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Russia"
+    },
+    {
+      "name": "Rwanda",
+      "capital": [
+        "Kigali"
+      ],
+      "population": 14418145,
+      "density": 578.0,
+      "area": 26338.0,
+      "neighbors": [
+        "Burundi",
+        "Democratic Republic of the Congo",
+        "Tanzania",
+        "Uganda"
+      ],
+      "languages": [
+        "Kinyarwanda",
+        "English",
+        "French",
+        "Swahili"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rwanda"
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "capital": [
+        "Basseterre"
+      ],
+      "population": 54338,
+      "density": 164.0,
+      "area": 261.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Federal parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis"
+    },
+    {
+      "name": "Saint Lucia",
+      "capital": [
+        "Castries"
+      ],
+      "population": 184100,
+      "density": 298.0,
+      "area": 617.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Saint_Lucia"
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "capital": [
+        "Kingstown"
+      ],
+      "population": 109296,
+      "density": 281.0,
+      "area": 389.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines"
+    },
+    {
+      "name": "Samoa",
+      "capital": [
+        "Apia"
+      ],
+      "population": 205557,
+      "density": 70.0,
+      "area": 2831.0,
+      "neighbors": [],
+      "languages": [
+        "Samoan",
+        "English"
+      ],
+      "timezones": [
+        "UTC+13:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Samoa"
+    },
+    {
+      "name": "San Marino",
+      "capital": [
+        "City of San Marino"
+      ],
+      "population": 33605,
+      "density": 560.0,
+      "area": 61.19,
+      "neighbors": [
+        "Italy"
+      ],
+      "languages": [
+        "Italian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Parliamentary diarchic directorial republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/San_Marino"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "capital": [
+        "São Tomé"
+      ],
+      "population": 220372,
+      "density": 199.7,
+      "area": 964.0,
+      "neighbors": [],
+      "languages": [
+        "Forro Creole",
+        "Angolar Creole",
+        "Principense Creole",
+        "Portuguese"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/São_Tomé_and_Príncipe"
+    },
+    {
+      "name": "Saudi Arabia",
+      "capital": [
+        "Riyadh"
+      ],
+      "population": 35325004,
+      "density": 16.0,
+      "area": 2149690.0,
+      "neighbors": [
+        "Bahrain",
+        "Iraq",
+        "Jordan",
+        "Kuwait",
+        "Oman",
+        "Qatar",
+        "United Arab Emirates",
+        "Yemen"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary Islamic absolute monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Saudi_Arabia"
+    },
+    {
+      "name": "Senegal",
+      "capital": [
+        "Dakar"
+      ],
+      "population": 18847519,
+      "density": 96.0,
+      "area": 196722.0,
+      "neighbors": [
+        "Gambia",
+        "Guinea",
+        "Guinea-Bissau",
+        "Mali",
+        "Mauritania"
+      ],
+      "languages": [
+        "French",
+        "Wolof",
+        "Serer",
+        "Diola",
+        "Pulaar",
+        "Soninke",
+        "Mandinka"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Senegal"
+    },
+    {
+      "name": "Serbia",
+      "capital": [
+        "Belgrade"
+      ],
+      "population": 6532019,
+      "density": 84.0,
+      "area": 88499.0,
+      "neighbors": [
+        "Bosnia and Herzegovina",
+        "Bulgaria",
+        "Croatia",
+        "Hungary",
+        "Montenegro",
+        "North Macedonia",
+        "Romania"
+      ],
+      "languages": [
+        "Serbian"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Serbia"
+    },
+    {
+      "name": "Seychelles",
+      "capital": [
+        "Victoria"
+      ],
+      "population": 121355,
+      "density": 262.3,
+      "area": 457.0,
+      "neighbors": [],
+      "languages": [
+        "Seychellois Creole",
+        "English",
+        "French"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Seychelles"
+    },
+    {
+      "name": "Sierra Leone",
+      "capital": [
+        "Freetown"
+      ],
+      "population": 8460512,
+      "density": 124.0,
+      "area": 73252.0,
+      "neighbors": [
+        "Guinea",
+        "Liberia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sierra_Leone"
+    },
+    {
+      "name": "Singapore",
+      "capital": [
+        "Singapore"
+      ],
+      "population": 6110200,
+      "density": 8290.0,
+      "area": 744.3,
+      "neighbors": [],
+      "languages": [
+        "English",
+        "Malay",
+        "Mandarin",
+        "Tamil"
+      ],
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Singapore"
+    },
+    {
+      "name": "Slovakia",
+      "capital": [
+        "Bratislava"
+      ],
+      "population": 5403009,
+      "density": 110.0,
+      "area": 49035.0,
+      "neighbors": [
+        "Austria",
+        "Czech Republic",
+        "Hungary",
+        "Poland",
+        "Ukraine"
+      ],
+      "languages": [
+        "Slovak"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Slovakia"
+    },
+    {
+      "name": "Slovenia",
+      "capital": [
+        "Ljubljana"
+      ],
+      "population": 2138751,
+      "density": 105.5,
+      "area": 20272.0,
+      "neighbors": [
+        "Austria",
+        "Croatia",
+        "Hungary",
+        "Italy"
+      ],
+      "languages": [
+        "Slovene"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Slovenia"
+    },
+    {
+      "name": "Solomon Islands",
+      "capital": [
+        "Honiara"
+      ],
+      "population": 828857,
+      "density": 28.68,
+      "area": 28896.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+11:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Solomon_Islands"
+    },
+    {
+      "name": "Somalia",
+      "capital": [
+        "Mogadishu"
+      ],
+      "population": 20305907,
+      "density": 27.2,
+      "area": 637657.0,
+      "neighbors": [
+        "Djibouti",
+        "Ethiopia",
+        "Kenya"
+      ],
+      "languages": [
+        "Somali"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Federal parliamentary republic under a Provisional Constitution",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Somalia"
+    },
+    {
+      "name": "South Africa",
+      "capital": [
+        "Pretoria",
+        "Cape Town",
+        "Bloemfontein"
+      ],
+      "population": 63015904,
+      "density": 50.8,
+      "area": 1221037.0,
+      "neighbors": [
+        "Botswana",
+        "Eswatini",
+        "Lesotho",
+        "Mozambique",
+        "Namibia",
+        "Zimbabwe"
+      ],
+      "languages": [
+        "Afrikaans",
+        "English",
+        "Ndebele",
+        "Sepedi",
+        "Sesotho",
+        "Setswana",
+        "South African Sign Language",
+        "Swazi",
+        "Tshivenda",
+        "Xhosa",
+        "Xitsonga",
+        "Zulu",
+        "Khoe languages",
+        "Nama",
+        "Khoisan languages",
+        "German",
+        "Greek",
+        "Gujarati",
+        "Hindi",
+        "Portuguese",
+        "Telugu",
+        "Tamil",
+        "Urdu",
+        "Arabic",
+        "Hebrew",
+        "Sanskrit"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary parliamentary republic with an executive presidency",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/South_Africa"
+    },
+    {
+      "name": "South Korea",
+      "capital": [
+        "Seoul"
+      ],
+      "population": 51106229,
+      "density": 509.0,
+      "area": 100472.0,
+      "neighbors": [
+        "North Korea"
+      ],
+      "languages": [
+        "Korean",
+        "Korean Sign Language"
+      ],
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/South_Korea"
+    },
+    {
+      "name": "South Sudan",
+      "capital": [
+        "Juba"
+      ],
+      "population": 12703714,
+      "density": 19.0,
+      "area": 644329.0,
+      "neighbors": [
+        "Central African Republic",
+        "Democratic Republic of the Congo",
+        "Ethiopia",
+        "Kenya",
+        "Sudan",
+        "Uganda"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Federal presidential republic under a provisional government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/South_Sudan"
+    },
+    {
+      "name": "Spain",
+      "capital": [
+        "Madrid"
+      ],
+      "population": 49935642,
+      "density": 98.0,
+      "area": 506030.0,
+      "neighbors": [
+        "Andorra",
+        "France",
+        "Morocco",
+        "Portugal",
+        "United Kingdom"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Spain"
+    },
+    {
+      "name": "Sri Lanka",
+      "capital": [
+        "Sri Jayawardenepura Kotte",
+        "Colombo"
+      ],
+      "population": 21756000,
+      "density": 337.7,
+      "area": 67240.0,
+      "neighbors": [],
+      "languages": [
+        "Sinhala",
+        "Tamil"
+      ],
+      "timezones": [
+        "UTC+05:30"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sri_Lanka"
+    },
+    {
+      "name": "Sudan",
+      "capital": [
+        "Khartoum"
+      ],
+      "population": 51767437,
+      "density": 21.3,
+      "area": 1886068.0,
+      "neighbors": [
+        "Central African Republic",
+        "Chad",
+        "Egypt",
+        "Eritrea",
+        "Ethiopia",
+        "Libya",
+        "South Sudan"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Federal republic under a military junta",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sudan"
+    },
+    {
+      "name": "Suriname",
+      "capital": [
+        "Paramaribo"
+      ],
+      "population": 632638,
+      "density": 3.9,
+      "area": 165940.0,
+      "neighbors": [
+        "Brazil",
+        "France",
+        "Guyana"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "political_system": "Unitary assembly-independent presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Suriname"
+    },
+    {
+      "name": "Sweden",
+      "capital": [
+        "Stockholm"
+      ],
+      "population": 10613531,
+      "density": 25.0,
+      "area": 450295.0,
+      "neighbors": [
+        "Finland",
+        "Norway"
+      ],
+      "languages": [
+        "Swedish"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sweden"
+    },
+    {
+      "name": "Switzerland",
+      "capital": [
+        "Bern"
+      ],
+      "population": 9154242,
+      "density": 222.0,
+      "area": 41291.0,
+      "neighbors": [
+        "Austria",
+        "France",
+        "Germany",
+        "Italy",
+        "Liechtenstein"
+      ],
+      "languages": [
+        "German",
+        "French",
+        "Italian",
+        "Romansh"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Federal assembly-independent directorial republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Switzerland"
+    },
+    {
+      "name": "Syria",
+      "capital": [
+        "Damascus"
+      ],
+      "population": 26657437,
+      "density": 118.3,
+      "area": 185180.0,
+      "neighbors": [
+        "Iraq",
+        "Israel",
+        "Jordan",
+        "Lebanon",
+        "Turkey"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary presidential republic under a transitional government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Syria"
+    },
+    {
+      "name": "Tajikistan",
+      "capital": [
+        "Dushanbe"
+      ],
+      "population": 10786734,
+      "density": 75.4,
+      "area": 143100.0,
+      "neighbors": [
+        "Afghanistan",
+        "China",
+        "Kyrgyzstan",
+        "Uzbekistan"
+      ],
+      "languages": [
+        "Tajik",
+        "Russian"
+      ],
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "political_system": "Unitary presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tajikistan"
+    },
+    {
+      "name": "Tanzania",
+      "capital": [
+        "Dodoma"
+      ],
+      "population": 67462121,
+      "density": 65.2,
+      "area": 947303.0,
+      "neighbors": [
+        "Burundi",
+        "Democratic Republic of the Congo",
+        "Kenya",
+        "Malawi",
+        "Mozambique",
+        "Rwanda",
+        "Uganda",
+        "Zambia"
+      ],
+      "languages": [
+        "Swahili",
+        "English"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary dominant-party presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tanzania"
+    },
+    {
+      "name": "Thailand",
+      "capital": [
+        "Bangkok"
+      ],
+      "population": 65975198,
+      "density": 132.1,
+      "area": 513120.0,
+      "neighbors": [
+        "Cambodia",
+        "Laos",
+        "Malaysia",
+        "Myanmar"
+      ],
+      "languages": [
+        "Thai"
+      ],
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Thailand"
+    },
+    {
+      "name": "Timor-Leste",
+      "capital": [
+        "Dili"
+      ],
+      "population": 1434991,
+      "density": 94.0,
+      "area": 15007.0,
+      "neighbors": [
+        "Indonesia"
+      ],
+      "languages": [
+        "Portuguese",
+        "Tetun"
+      ],
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Timor-Leste"
+    },
+    {
+      "name": "Togo",
+      "capital": [
+        "Lomé"
+      ],
+      "population": 9583381,
+      "density": 125.9,
+      "area": 56785.0,
+      "neighbors": [
+        "Benin",
+        "Burkina Faso",
+        "Ghana"
+      ],
+      "languages": [
+        "French"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary parliamentary republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Togo"
+    },
+    {
+      "name": "Tonga",
+      "capital": [
+        "Nukuʻalofa"
+      ],
+      "population": 100179,
+      "density": 139.0,
+      "area": 748.0,
+      "neighbors": [],
+      "languages": [
+        "Tongan",
+        "English"
+      ],
+      "timezones": [
+        "UTC+13:00"
+      ],
+      "political_system": "Semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tonga"
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "capital": [
+        "Port of Spain"
+      ],
+      "population": 1512779,
+      "density": 294.0,
+      "area": 5131.0,
+      "neighbors": [],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+    },
+    {
+      "name": "Tunisia",
+      "capital": [
+        "Tunis"
+      ],
+      "population": 11972169,
+      "density": 79.0,
+      "area": 163610.0,
+      "neighbors": [
+        "Algeria",
+        "Libya"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tunisia"
+    },
+    {
+      "name": "Turkey",
+      "capital": [
+        "Ankara"
+      ],
+      "population": 86092168,
+      "density": 112.0,
+      "area": 783562.0,
+      "neighbors": [
+        "Armenia",
+        "Azerbaijan",
+        "Bulgaria",
+        "Georgia",
+        "Greece",
+        "Iran",
+        "Iraq",
+        "Syria"
+      ],
+      "languages": [
+        "Turkish"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Turkey"
+    },
+    {
+      "name": "Turkmenistan",
+      "capital": [
+        "Ashgabat"
+      ],
+      "population": 7057841,
+      "density": 14.4,
+      "area": 491210.0,
+      "neighbors": [
+        "Afghanistan",
+        "Iran",
+        "Kazakhstan",
+        "Uzbekistan"
+      ],
+      "languages": [
+        "Turkmen"
+      ],
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "political_system": "Unitary presidential republic under a totalitarian hereditary dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Turkmenistan"
+    },
+    {
+      "name": "Tuvalu",
+      "capital": [
+        "Funafuti"
+      ],
+      "population": 10643,
+      "density": 423.0,
+      "area": 26.26,
+      "neighbors": [],
+      "languages": [
+        "Tuvaluan",
+        "English"
+      ],
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "political_system": "Constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tuvalu"
+    },
+    {
+      "name": "Uganda",
+      "capital": [
+        "Kampala"
+      ],
+      "population": 45905417,
+      "density": 157.1,
+      "area": 241038.0,
+      "neighbors": [
+        "Democratic Republic of the Congo",
+        "Kenya",
+        "Rwanda",
+        "South Sudan",
+        "Tanzania"
+      ],
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uganda"
+    },
+    {
+      "name": "Ukraine",
+      "capital": [
+        "Kyiv"
+      ],
+      "population": 32423000,
+      "density": 53.7,
+      "area": 603628.0,
+      "neighbors": [
+        "Belarus",
+        "Hungary",
+        "Moldova",
+        "Poland",
+        "Romania",
+        "Russia",
+        "Slovakia"
+      ],
+      "languages": [
+        "Ukrainian"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ukraine"
+    },
+    {
+      "name": "United Arab Emirates",
+      "capital": [
+        "Abu Dhabi"
+      ],
+      "population": 11027129,
+      "density": 132.0,
+      "area": 83600.0,
+      "neighbors": [
+        "Oman",
+        "Saudi Arabia"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "political_system": "Federal semi-presidential elective semi-constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+    },
+    {
+      "name": "United Kingdom",
+      "capital": [
+        "London"
+      ],
+      "population": 69483939,
+      "density": 287.0,
+      "area": 244376.0,
+      "neighbors": [
+        "Cyprus",
+        "Ireland",
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "political_system": "Unitary parliamentary constitutional monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/United_Kingdom"
+    },
+    {
+      "name": "United States",
+      "capital": [
+        "Washington, D.C."
+      ],
+      "population": 341784857,
+      "density": 37.4,
+      "area": 9833520.0,
+      "neighbors": [
+        "Canada",
+        "Mexico"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC-12:00",
+        "UTC-11:00",
+        "UTC-10:00",
+        "UTC-09:00",
+        "UTC-08:00",
+        "UTC-07:00",
+        "UTC-06:00",
+        "UTC-05:00",
+        "UTC-04:00"
+      ],
+      "political_system": "Federal presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/United_States"
+    },
+    {
+      "name": "Uruguay",
+      "capital": [
+        "Montevideo"
+      ],
+      "population": 3499451,
+      "density": 19.5,
+      "area": 176215.0,
+      "neighbors": [
+        "Argentina",
+        "Brazil"
+      ],
+      "languages": [
+        "Spanish",
+        "Uruguayan Sign Language"
+      ],
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uruguay"
+    },
+    {
+      "name": "Uzbekistan",
+      "capital": [
+        "Tashkent"
+      ],
+      "population": 39047321,
+      "density": 87.0,
+      "area": 448978.0,
+      "neighbors": [
+        "Afghanistan",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Turkmenistan"
+      ],
+      "languages": [
+        "Uzbek"
+      ],
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "political_system": "Unitary semi-presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uzbekistan"
+    },
+    {
+      "name": "Vanuatu",
+      "capital": [
+        "Port Vila"
+      ],
+      "population": 335908,
+      "density": 27.6,
+      "area": 12189.0,
+      "neighbors": [],
+      "languages": [
+        "Bislama",
+        "English",
+        "French"
+      ],
+      "timezones": [
+        "UTC+11:00"
+      ],
+      "political_system": "Unitary parliamentary republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vanuatu"
+    },
+    {
+      "name": "Vatican City",
+      "capital": [
+        "Vatican City"
+      ],
+      "population": 882,
+      "density": 2205.0,
+      "area": 0.49,
+      "neighbors": [
+        "Italy"
+      ],
+      "languages": [
+        "Italian",
+        "Latin"
+      ],
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "political_system": "Unitary theocratic elective absolute monarchy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vatican_City"
+    },
+    {
+      "name": "Venezuela",
+      "capital": [
+        "Caracas"
+      ],
+      "population": 31800000,
+      "density": 32.0,
+      "area": 916445.0,
+      "neighbors": [
+        "Brazil",
+        "Colombia",
+        "Guyana"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "political_system": "Federal presidential republic under an authoritarian dictatorship",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Venezuela"
+    },
+    {
+      "name": "Vietnam",
+      "capital": [
+        "Hanoi"
+      ],
+      "population": 102300000,
+      "density": 309.0,
+      "area": 331344.82,
+      "neighbors": [
+        "Cambodia",
+        "China",
+        "Laos"
+      ],
+      "languages": [
+        "Vietnamese"
+      ],
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "political_system": "Unitary communist state",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vietnam"
+    },
+    {
+      "name": "Yemen",
+      "capital": [
+        "Sanaa"
+      ],
+      "population": 32684503,
+      "density": 71.8,
+      "area": 455503.0,
+      "neighbors": [
+        "Oman",
+        "Saudi Arabia"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "political_system": "Unitary semi-presidential republic under a provisional government",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yemen"
+    },
+    {
+      "name": "Zambia",
+      "capital": [
+        "Lusaka"
+      ],
+      "population": 20216029,
+      "density": 17.2,
+      "area": 752617.0,
+      "neighbors": [
+        "Angola",
+        "Botswana",
+        "Democratic Republic of the Congo",
+        "Malawi",
+        "Mozambique",
+        "Namibia",
+        "Tanzania",
+        "Zimbabwe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary presidential republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zambia"
+    },
+    {
+      "name": "Zimbabwe",
+      "capital": [
+        "Harare"
+      ],
+      "population": 17166852,
+      "density": 45.0,
+      "area": 390757.0,
+      "neighbors": [
+        "Botswana",
+        "Mozambique",
+        "South Africa",
+        "Zambia"
+      ],
+      "languages": [
+        "Chewa",
+        "Chibarwe",
+        "English",
+        "Kalanga",
+        "Khoisan",
+        "Nambya",
+        "Ndau",
+        "Ndebele",
+        "Shangani",
+        "Shona",
+        "Sotho",
+        "Tonga",
+        "Tswana",
+        "Venda",
+        "Xhosa",
+        "Zimbabwean sign language"
+      ],
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "political_system": "Unitary assembly-independent republic",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zimbabwe"
+    }
+  ]
+}

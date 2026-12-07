@@ -43,6 +43,8 @@ Thumbs.db
 *.db
 *.sqlite
 *.sqlite3
+data/cache/
+data/sample_*.json
 
 # Logs & test artifacts
 logs/

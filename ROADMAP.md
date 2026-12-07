@@ -59,8 +59,8 @@ States-of-the-World/
 
 - [x] Creare repository Git și sincronizare cu GitHub (`States-of-the-World`)
 - [x] Configurare `.gitignore` (excludere `.venv`, `.idea`, `.env`, fișiere `.db`, loguri)
-- [ ] Creare structură de directoare (`src/`, `tests/`, `data/`)
-- [ ] Configurare management dependențe (`requirements.txt` / `pyproject.toml`) și `.env.example`
+- [x] Creare structură de directoare (`src/`, `tests/`, `data/`)
+- [x] Configurare management dependențe (`requirements.txt` / `pyproject.toml`)
 
 ---
 
@@ -69,9 +69,9 @@ States-of-the-World/
 **Obiectiv:** Construirea unui crawler care colectează informații despre toate statele lumii de pe Wikipedia și normalizează câmpurile extrase.
 
 ### Pași de implementare
-- [ ] Identificarea listei complete de state suverane de pe Wikipedia (ex. *List of sovereign states*) și colectarea link-urilor către paginile individuale ale țărilor.
-- [ ] Implementarea unui client HTTP responsabil (header `User-Agent` descriptiv, retry cu backoff, caching local HTML opțional pentru dezvoltare rapidă fără a suprasolicita Wikipedia).
-- [ ] Parsarea infobox-urilor și a secțiunilor relevante pentru extragerea tuturor atributelor cerute:
+- [x] Identificarea listei complete de state suverane de pe Wikipedia (ex. *List of sovereign states*) și colectarea link-urilor către paginile individuale ale țărilor.
+- [x] Implementarea unui client HTTP responsabil (header `User-Agent` descriptiv, retry cu backoff, caching local HTML opțional pentru dezvoltare rapidă fără a suprasolicita Wikipedia).
+- [x] Parsarea infobox-urilor și a secțiunilor relevante pentru extragerea tuturor atributelor cerute:
   - `name` (numele statului)
   - `capital` (capitala / capitalele)
   - `population` (populația — valoare numerică întreagă)
@@ -81,12 +81,12 @@ States-of-the-World/
   - `language` (limbile oficiale / naționale)
   - `timezone` (fusurile orare, ex. `UTC+2`, `UTC-5`)
   - `political_system` (forma de guvernământ / sistemul politic)
-- [ ] Curățarea și normalizarea datelor:
+- [x] Curățarea și normalizarea datelor:
   - Eliminarea notelor de subsol (`[1]`, `[a]`), simbolurilor invizibile și unităților duplicate (ex. conversie `sq mi` → `km²` dacă este necesar).
   - Standardizarea formatului numeric și calculul/verificarea consistenței densității (`population / area`).
   - Tratarea cazurilor speciale: state insulare fără vecini, state fără capitală oficială sau cu capitale multiple, state cu multiple fusuri orare / limbi oficiale.
-- [ ] Validarea dataset-ului extras (ex. cu scheme `Pydantic`) și raportarea eventualelor câmpuri lipsă sau anomalii.
-- [ ] Salvarea dataset-ului structurat într-un format consistent (`data/countries_normalized.json`).
+- [x] Validarea dataset-ului extras (ex. cu scheme `Pydantic`) și raportarea eventualelor câmpuri lipsă sau anomalii.
+- [x] Salvarea dataset-ului structurat într-un format consistent (`data/countries.json`).
 
 **Output funcțional:** Dataset structurat, curățat și validat conținând toate statele și atributele cerute într-un format consistent.
 
@@ -234,8 +234,8 @@ States-of-the-World/
 
 | Fază | Descriere | Status |
 | :--- | :--- | :--- |
-| **Faza 0** | Inițializare proiect, Git & Roadmap | 🟡 În curs |
-| **Faza 1** | Web Crawling & Normalizare Date (Wikipedia) | ⬜ Neînceput |
+| **Faza 0** | Inițializare proiect, Git & Roadmap | ✅ Finalizat |
+| **Faza 1** | Web Crawling & Normalizare Date (Wikipedia) | ✅ Finalizat |
 | **Faza 2** | Schemă Bază de Date & Populare | ⬜ Neînceput |
 | **Faza 3** | REST API de Bază (`/top-10-population`, `/top-10-density`) | ⬜ Neînceput |
 | **Faza 4** | Rute Avansate de Filtrare & Agregări | ⬜ Neînceput |
