@@ -97,20 +97,20 @@ States-of-the-World/
 **Obiectiv:** Proiectarea unei scheme relaționale bine normalizate și popularea bazei de date cu datele extrase în Faza 1.
 
 ### Pași de implementare
-- [ ] Proiectarea schemei relaționale (normalizare 3NF):
+- [x] Proiectarea schemei relaționale (normalizare 3NF):
   - `countries` (`id`, `name`, `capital`, `population`, `density`, `area`, `political_system_id`, `wikipedia_url`, `updated_at`)
   - `political_systems` (`id`, `name`) — sau categorie normalizată (ex. republică parlamentară, monarhie constituțională etc.)
   - `languages` (`id`, `name`) + tabelă de legătură `country_languages` (`country_id`, `language_id`)
   - `timezones` (`id`, `utc_offset`) + tabelă de legătură `country_timezones` (`country_id`, `timezone_id`)
   - `country_neighbors` (`country_id`, `neighbor_id`) — relație Many-to-Many (self-referencing)
-- [ ] Definirea constrângerilor de integritate:
+- [x] Definirea constrângerilor de integritate:
   - `PRIMARY KEY`, `FOREIGN KEY` (cu `ON DELETE CASCADE` unde are sens)
   - `UNIQUE` (ex. nume unic de țară, perechi unice în tabelele pivot)
   - `NOT NULL` pentru câmpurile esențiale
   - `CHECK` constraints (`population >= 0`, `area > 0`, `density >= 0`, `country_id != neighbor_id`)
-- [ ] Maparea câmpurilor din dataset-ul normalizat către tabelele relaționale (inclusiv rezolvarea numelor vecinilor către `country_id`).
-- [ ] Implementarea scriptului idempotent de creare a tabelelor și populare a bazei de date (rulabil repetat fără dubluri).
-- [ ] Verificarea integrității post-populare (număr total de țări, acoperirea relațiilor de vecinătate, limbi și fusuri orare).
+- [x] Maparea câmpurilor din dataset-ul normalizat către tabelele relaționale (inclusiv rezolvarea numelor vecinilor către `country_id`).
+- [x] Implementarea scriptului idempotent de creare a tabelelor și populare a bazei de date (rulabil repetat fără dubluri).
+- [x] Verificarea integrității post-populare (număr total de țări, acoperirea relațiilor de vecinătate, limbi și fusuri orare).
 
 **Output funcțional:** Bază de date relațională complet populată, cu constrângeri active, reflectând toate statele și atributele acestora.
 
@@ -236,7 +236,7 @@ States-of-the-World/
 | :--- | :--- | :--- |
 | **Faza 0** | Inițializare proiect, Git & Roadmap | ✅ Finalizat |
 | **Faza 1** | Web Crawling & Normalizare Date (Wikipedia) | ✅ Finalizat |
-| **Faza 2** | Schemă Bază de Date & Populare | ⬜ Neînceput |
+| **Faza 2** | Schemă Bază de Date & Populare | ✅ Finalizat |
 | **Faza 3** | REST API de Bază (`/top-10-population`, `/top-10-density`) | ⬜ Neînceput |
 | **Faza 4** | Rute Avansate de Filtrare & Agregări | ⬜ Neînceput |
 | **Faza 5** | Optimizare, Indexare & Error Handling | ⬜ Neînceput |

@@ -41,6 +41,8 @@ Thumbs.db
 
 # Database & local data caches
 *.db
+*.db-wal
+*.db-shm
 *.sqlite
 *.sqlite3
 data/cache/
