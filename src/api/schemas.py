@@ -68,3 +68,53 @@ class TopCountriesResponse(BaseModel):
     metric: str
     count: int = Field(ge=0)
     items: list[CountryResponse]
+
+
+class CountryNeighborsResponse(BaseModel):
+    """Land-border neighbors of a specific country."""
+
+    country: str
+    neighbor_count: int = Field(ge=0)
+    neighbors: list[CountryResponse]
+
+
+class CountryHighlight(BaseModel):
+    """Compact country + metric highlight used in global summary statistics."""
+
+    name: str
+    value: int | float
+
+
+class StatsSummaryResponse(BaseModel):
+    """Global aggregate statistics across all sovereign states."""
+
+    total_countries: int = Field(ge=0)
+    total_population: int = Field(ge=0)
+    total_area_km2: float = Field(ge=0.0)
+    average_density: float | None
+    island_countries_count: int = Field(ge=0)
+    total_languages: int = Field(ge=0)
+    total_timezones: int = Field(ge=0)
+    total_political_systems: int = Field(ge=0)
+    most_populated: CountryHighlight | None
+    least_populated: CountryHighlight | None
+    largest_by_area: CountryHighlight | None
+    smallest_by_area: CountryHighlight | None
+    most_dense: CountryHighlight | None
+
+
+class GroupStatItem(BaseModel):
+    """Single bucket in a grouped aggregation query (language, timezone, political system)."""
+
+    key: str
+    country_count: int = Field(ge=0)
+    total_population: int = Field(ge=0)
+    average_density: float | None = None
+
+
+class GroupedStatsResponse(BaseModel):
+    """Grouped statistics response useful for dashboards and charting."""
+
+    group_by: str
+    total_groups: int = Field(ge=0)
+    items: list[GroupStatItem]

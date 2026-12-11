@@ -22,7 +22,7 @@ class APIConfig:
         "REST API providing structured geographic, demographic, and political data "
         "for all 195 sovereign states of the world."
     )
-    version: str = "0.3.0"
+    version: str = "0.4.0"
     database_url: str = field(default_factory=default_database_url)
     cors_origins: list[str] = field(default_factory=_default_cors_origins)
     default_limit: int = 50

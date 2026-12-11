@@ -140,14 +140,14 @@ States-of-the-World/
 **Obiectiv:** Extinderea API-ului cu rute și parametri flexibili de filtrare și căutare.
 
 ### Pași de implementare
-- [ ] Implementarea filtrării flexibile prin query parameters și/sau endpoint-uri dedicate:
+- [x] Implementarea filtrării flexibile prin query parameters și/sau endpoint-uri dedicate:
   - Filtrare după fus orar: `GET /countries?timezone=UTC+2` (sau `GET /countries/by-timezone/{timezone}`)
   - Filtrare după limbă: `GET /countries?language=Romanian` (sau `GET /countries/by-language/{language}`)
   - Filtrare după sistem politic: `GET /countries?political_system=Republic`
   - Filtrare după vecini: `GET /countries/{name}/neighbors` și `GET /countries?neighbor=Romania` (plus filtrare pentru țări fără vecini / insulare)
-- [ ] Suport pentru filtrare combinată (ex. limbă + sistem politic + intervale `min_population` / `max_population`, `min_area` / `max_area`).
-- [ ] Suport pentru sortare (`sort_by`, `order=asc|desc`), căutare case-insensitive și paginare (`limit`, `offset`).
-- [ ] Endpoint-uri de agregare/statistici (ex. `GET /stats/summary`, `GET /stats/by-political-system`, `GET /stats/by-language`) utile atât utilizatorilor API, cât și agentului din Faza 7.
+- [x] Suport pentru filtrare combinată (ex. limbă + sistem politic + intervale `min_population` / `max_population`, `min_area` / `max_area`).
+- [x] Suport pentru sortare (`sort_by`, `order=asc|desc`), căutare case-insensitive și paginare (`limit`, `offset`).
+- [x] Endpoint-uri de agregare/statistici (ex. `GET /stats/summary`, `GET /stats/by-political-system`, `GET /stats/by-language`) utile atât utilizatorilor API, cât și agentului din Faza 7.
 
 **Output funcțional:** API capabil să execute interogări complexe și combinate pe toate dimensiunile cerute, returnând liste corecte și structurate în JSON.
 
@@ -238,7 +238,7 @@ States-of-the-World/
 | **Faza 1** | Web Crawling & Normalizare Date (Wikipedia) | ✅ Finalizat |
 | **Faza 2** | Schemă Bază de Date & Populare | ✅ Finalizat |
 | **Faza 3** | REST API de Bază (`/top-10-population`, `/top-10-density`) | ✅ Finalizat |
-| **Faza 4** | Rute Avansate de Filtrare & Agregări | ⬜ Neînceput |
+| **Faza 4** | Rute Avansate de Filtrare & Agregări | ✅ Finalizat |
 | **Faza 5** | Optimizare, Indexare & Error Handling | ⬜ Neînceput |
 | **Faza 6** | Testare Automată, Logging & Documentație | ⬜ Neînceput |
 | **Faza 7 (Extra)** | Agent AI în Limbaj Natural + GUI + Grafice Interactive | ⬜ Neînceput |

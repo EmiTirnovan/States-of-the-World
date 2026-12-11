@@ -10,7 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import Engine
 
 from src.api.config import APIConfig
-from src.api.routers import countries, health
+from src.api.routers import countries, health, stats
 from src.db.session import create_db_engine, create_session_factory, init_db
 
 
@@ -52,6 +52,7 @@ def create_app(
 
     application.include_router(health.router)
     application.include_router(countries.router)
+    application.include_router(stats.router)
 
     return application
 
