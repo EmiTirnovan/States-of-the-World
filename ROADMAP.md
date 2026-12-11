@@ -121,15 +121,15 @@ States-of-the-World/
 **Obiectiv:** Implementarea unui REST API cu rute `GET` pentru interogările principale.
 
 ### Pași de implementare
-- [ ] Configurarea aplicației `FastAPI` (structură modulară cu `APIRouter`, injectare de dependențe pentru sesiunea DB, configurare CORS).
-- [ ] Definirea schemelor de răspuns (`Pydantic`) pentru serializare clară și predictibilă în format JSON.
-- [ ] Implementarea rutelor de bază:
+- [x] Configurarea aplicației `FastAPI` (structură modulară cu `APIRouter`, injectare de dependențe pentru sesiunea DB, configurare CORS).
+- [x] Definirea schemelor de răspuns (`Pydantic`) pentru serializare clară și predictibilă în format JSON.
+- [x] Implementarea rutelor de bază:
   - `GET /health` — verificare stare API și conexiune DB
   - `GET /top-10-population` — top 10 state după populație (descrescător)
   - `GET /top-10-density` — top 10 state după densitate (descrescător)
   - `GET /countries` — listarea statelor (cu paginare de bază)
   - `GET /countries/{name}` — detalii complete pentru un stat specific
-- [ ] Verificarea manuală prin Swagger UI (`/docs`) și verificarea acurateței datelor returnate.
+- [x] Verificarea manuală prin Swagger UI (`/docs`) și verificarea acurateței datelor returnate.
 
 **Output funcțional:** REST API funcțional care returnează răspunsuri JSON corecte pentru top 10 populație, top 10 densitate și detaliile statelor.
 
@@ -237,7 +237,7 @@ States-of-the-World/
 | **Faza 0** | Inițializare proiect, Git & Roadmap | ✅ Finalizat |
 | **Faza 1** | Web Crawling & Normalizare Date (Wikipedia) | ✅ Finalizat |
 | **Faza 2** | Schemă Bază de Date & Populare | ✅ Finalizat |
-| **Faza 3** | REST API de Bază (`/top-10-population`, `/top-10-density`) | ⬜ Neînceput |
+| **Faza 3** | REST API de Bază (`/top-10-population`, `/top-10-density`) | ✅ Finalizat |
 | **Faza 4** | Rute Avansate de Filtrare & Agregări | ⬜ Neînceput |
 | **Faza 5** | Optimizare, Indexare & Error Handling | ⬜ Neînceput |
 | **Faza 6** | Testare Automată, Logging & Documentație | ⬜ Neînceput |
